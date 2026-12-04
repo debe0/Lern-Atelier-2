@@ -16,4 +16,13 @@
 
 ## 4. Tag, 13.11.2026
 ### Ziele:
-1. Am eigenen Projekt weiterarbeiten.
+1. Am eigenen Projekt weiterarbeiten. 
+
+## 5. Tag, 22.11.2026
+### Ziele: 
+1. Eigenes Projekt weiterarbeiten.
+
+## 7. Tag, 04.12.2026
+### Ziele: 
+1. Eigenes Projekt arbeiten.
+2. Oder auch Modul 162 bearbeiten. 
