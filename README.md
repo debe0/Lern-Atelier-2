@@ -29,4 +29,4 @@
 
 ## 8. Tag, 11.12.2026
 Die weitere Planung (inklusive Checklisten) wird ab hier im Issue geführt. 
-**[Planung ab Tag 8 (Issue)](https://github.com/debe0/Lern-Atelier-2/issues/1)**
+[Planung ab Tag 8 (Issue)](https://github.com/debe0/Lern-Atelier-2/issues/1)
