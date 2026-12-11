@@ -28,6 +28,5 @@
 2. Oder auch Modul 162 bearbeiten. 
 
 ## 8. Tag, 11.12.2026
-### Ziele:
-- [ ] 1h lang am Modul 162 arbeiten. 
-- [ ] Offene Fragen meines Projekts klären. 
+Die weitere Planung (inklusive Checklisten) wird ab hier im Issue geführt. 
+**[Planung ab Tag 8] (https://github.com/debe0/Lern-Atelier-2/issues/1)**
